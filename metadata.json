@@ -1,0 +1,8 @@
+{
+  "name": "IntrusiGen - AI Powered IDS",
+  "description": "An AI-powered Intrusion Detection System that uses advanced machine learning to detect and visualize network threats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
